@@ -1,5 +1,5 @@
 # CORTEX Health AI, full site text
-Generated 2026-09-11 from the published pages. The fact file is https://cortexhealthai.com/llms.txt.
+Generated 2026-12-06 from the published pages. The fact file is https://cortexhealthai.com/llms.txt.
 
 
 
@@ -748,7 +748,7 @@ Olita Odesho
 GLP-1 · Tirzepatide
 cold
 
-Amber Suprunowski
+Morgan Hale
 GLP-1 · Tirzepatide
 5d
 
